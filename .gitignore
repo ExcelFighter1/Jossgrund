@@ -1,0 +1,7 @@
+Cache/
+Build/
+DerivedData/
+*.log
+*.tmp
++.bak
+*.user
